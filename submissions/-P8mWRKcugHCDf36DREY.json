@@ -1,0 +1,60 @@
+{
+  "submissionId": "-P8mWRKcugHCDf36DREY",
+  "manufacturer": "Grumman",
+  "model": "G-73",
+  "nickname": "Mallard",
+  "categoryPrefix": "B",
+  "bank": "B4",
+  "description": "",
+  "identifyingFeatures": "",
+  "tags": [],
+  "uploaderUid": "VYNvvzp3kGPDwhd1ggNJvnxeRrg1",
+  "uploaderName": "AVIATOR",
+  "publishedAt": "2026-12-14T03:08:32.530Z",
+  "files": [
+    {
+      "path": "Grumman G-73 Mallard B4.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/aeroguesser/Aircraft-Library/main/Grumman%20G-73%20Mallard%20B4.jpg",
+      "manufacturer": "Grumman",
+      "model": "G-73",
+      "nickname": "Mallard",
+      "bank": "B4",
+      "categoryPrefix": "B",
+      "description": "",
+      "identifyingFeatures": ""
+    },
+    {
+      "path": "Grumman G-44 Widgeon B4.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/aeroguesser/Aircraft-Library/main/Grumman%20G-44%20Widgeon%20B4.jpg",
+      "manufacturer": "Grumman",
+      "model": "G-44",
+      "nickname": "Widgeon",
+      "bank": "B4",
+      "categoryPrefix": "B",
+      "description": "",
+      "identifyingFeatures": ""
+    },
+    {
+      "path": "Grumman G-21 Goose B4.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/aeroguesser/Aircraft-Library/main/Grumman%20G-21%20Goose%20B4.jpg",
+      "manufacturer": "Grumman",
+      "model": "G-21",
+      "nickname": "Goose",
+      "bank": "B4",
+      "categoryPrefix": "B",
+      "description": "",
+      "identifyingFeatures": ""
+    },
+    {
+      "path": "Grumman G-111 Albatross B4.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/aeroguesser/Aircraft-Library/main/Grumman%20G-111%20Albatross%20B4.jpg",
+      "manufacturer": "Grumman",
+      "model": "G-111",
+      "nickname": "Albatross",
+      "bank": "B4",
+      "categoryPrefix": "B",
+      "description": "",
+      "identifyingFeatures": ""
+    }
+  ]
+}
